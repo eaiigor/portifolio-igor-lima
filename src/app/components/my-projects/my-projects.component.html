@@ -4,6 +4,21 @@
   </div>
   <div class="projects">
     <article class="project" appReveal>
+      <a class="project__shot" href="https://financias.igorlima.dev/" target="_blank" rel="noopener" tabindex="-1">
+        <img src="assets/financias-cheche.png" [alt]="('projects.imageAlt' | translate) + ' Financias do Cheché'" loading="lazy" />
+      </a>
+      <div class="project__body">
+        <h3 class="project__title">Financias do Cheché</h3>
+        <p class="project__text">{{ 'projects.financiasPhrase' | translate }}</p>
+        <ul class="tags"><li>Next.js</li><li>React</li><li>TypeScript</li><li>SQLite</li></ul>
+        <div class="project__links">
+          <a href="https://financias.igorlima.dev/" target="_blank" rel="noopener"><i class="mdi mdi-open-in-new" aria-hidden="true"></i>{{ 'projects.demo' | translate }}</a>
+          <a href="https://github.com/eaiigor/financias-cheche" target="_blank" rel="noopener"><i class="mdi mdi-github" aria-hidden="true"></i>{{ 'projects.code' | translate }}</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project" appReveal>
       <a class="project__shot" href="https://iflowplus.igorlima.dev/" target="_blank" rel="noopener" tabindex="-1">
         <img src="assets/iflow-image.png" [alt]="('projects.imageAlt' | translate) + ' iFlow +'" loading="lazy" />
       </a>

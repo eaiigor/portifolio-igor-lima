@@ -41,6 +41,7 @@
     },
     "projects": {
         "projects": "Projetos",
+        "financiasPhrase": "App de finanças pessoais que junta conta e cartão via Open Finance (Pluggy): saldo, faturas futuras com parcelas, simulação de compras e para onde foi o dinheiro. PWA no celular e layout de sistema no PC.",
         "iflowPhrase": "Um simulador de sistema de streaming que permite adicionar os filmes em uma lista que é salva no local storage.",
         "agendaMusicalPhrase": "Uma agenda digital musical que lista todos os eventos musicais das CCB´s do setor LAMBARI-MG",
         "code": "Código",

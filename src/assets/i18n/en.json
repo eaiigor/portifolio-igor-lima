@@ -41,6 +41,7 @@
     },
     "projects": {
         "projects": "Projects",
+        "financiasPhrase": "Personal finance app that brings bank account and credit card together via Open Finance (Pluggy): balance, upcoming bills with installments, purchase simulation and where the money went. PWA on mobile and a desktop-app layout on PC.",
         "iflowPhrase": "A streaming system simulator that allows adding movies to a list saved in local storage.",
         "agendaMusicalPhrase": "A digital music agenda that lists all the musical events of the CCBs in the LAMBARI-MG sector.",
         "code": "Code",
