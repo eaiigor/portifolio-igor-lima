@@ -4,6 +4,21 @@
   </div>
   <div class="projects">
     <article class="project" appReveal>
+      <a class="project__shot" href="https://figurinhas.igorlima.dev/" target="_blank" rel="noopener" tabindex="-1">
+        <img src="assets/figurinhas.png" [alt]="('projects.imageAlt' | translate) + ' Figurinhas'" loading="lazy" />
+      </a>
+      <div class="project__body">
+        <h3 class="project__title">Figurinhas</h3>
+        <p class="project__text">{{ 'projects.figurinhasPhrase' | translate }}</p>
+        <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>ML Kit</li><li>JavaScript</li></ul>
+        <div class="project__links">
+          <a href="https://figurinhas.igorlima.dev/" target="_blank" rel="noopener"><i class="mdi mdi-open-in-new" aria-hidden="true"></i>{{ 'projects.demo' | translate }}</a>
+          <a href="https://github.com/eaiigor/figurinhas" target="_blank" rel="noopener"><i class="mdi mdi-github" aria-hidden="true"></i>{{ 'projects.code' | translate }}</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project" appReveal>
       <a class="project__shot" href="https://financias.igorlima.dev/" target="_blank" rel="noopener" tabindex="-1">
         <img src="assets/financias-cheche.png" [alt]="('projects.imageAlt' | translate) + ' Financias do Cheché'" loading="lazy" />
       </a>
