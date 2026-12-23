@@ -29,7 +29,8 @@
               "src/favicon.ico",
               "src/favicon.svg",
               "src/apple-touch-icon.png",
-              "src/assets"
+              "src/assets",
+              { "glob": "**/*", "input": "src/versoes", "output": "/" }
             ],
             "styles": [
               "src/styles.scss",
@@ -95,7 +96,8 @@
               "src/favicon.ico",
               "src/favicon.svg",
               "src/apple-touch-icon.png",
-              "src/assets"
+              "src/assets",
+              { "glob": "**/*", "input": "src/versoes", "output": "/" }
             ],
             "styles": [
               "src/styles.scss"
