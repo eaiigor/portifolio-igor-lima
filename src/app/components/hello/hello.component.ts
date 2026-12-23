@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 import { DurationPipe } from '../../shared/duration.pipe';
 import { JOBS } from '../../shared/jobs';
+import { TapSequence } from '../../shared/tap-sequence';
 
 @Component({
   selector: 'app-hello',
@@ -9,6 +10,21 @@ import { JOBS } from '../../shared/jobs';
 })
 export class HelloComponent {
   readonly companies = JOBS.length;
+
+  // Easter egg: 5 cliques seguidos no cartão "Sinais vitais" abrem o histórico de versões
+  historyOpen = false;
+  beating = false;
+  private readonly taps = new TapSequence(5, 1500);
+  private beatTimer?: ReturnType<typeof setTimeout>;
+
+  onMonitorTap(): void {
+    this.beating = false;
+    clearTimeout(this.beatTimer);
+    setTimeout(() => (this.beating = true)); // reinicia a animação a cada clique
+    this.beatTimer = setTimeout(() => (this.beating = false), 320);
+
+    if (this.taps.tap(Date.now())) this.historyOpen = true;
+  }
 
   // Soma só os meses trabalhados (sem os intervalos entre empregos e sem contar duas vezes o mês de troca).
   get monthsWorked(): number {

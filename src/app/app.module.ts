@@ -17,6 +17,7 @@ import { ToastrModule } from 'ngx-toastr';
 import { MyProjectsComponent } from './components/my-projects/my-projects.component';
 import { RevealDirective } from './shared/reveal.directive';
 import { DurationPipe } from './shared/duration.pipe';
+import { HistoryPanelComponent } from './components/history-panel/history-panel.component';
 import { HttpClientModule } from '@angular/common/http';
 import { HttpClient } from '@angular/common/http';
 import { TranslateHttpLoader } from '@ngx-translate/http-loader';
@@ -38,7 +39,8 @@ export function HttpLoaderFactory(http: HttpClient) {
     FooterComponent,
     MyProjectsComponent,
     RevealDirective,
-    DurationPipe
+    DurationPipe,
+    HistoryPanelComponent
   ],
   imports: [
     BrowserModule,

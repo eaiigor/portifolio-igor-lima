@@ -1,0 +1,25 @@
+<div class="history" *ngIf="open" (click)="close()">
+  <div class="history__card record" role="dialog" aria-modal="true" aria-labelledby="history-title" (click)="$event.stopPropagation()">
+    <div class="record__head history__head">
+      <span class="record__cross" aria-hidden="true"></span>
+      <span id="history-title">{{ 'history.title' | translate }}</span>
+      <button type="button" class="history__close" (click)="close()" [attr.aria-label]="'history.close' | translate" #closeBtn>
+        <i class="mdi mdi-close" aria-hidden="true"></i>
+      </button>
+    </div>
+    <p class="history__intro">{{ 'history.intro' | translate }}</p>
+    <ol class="history__list">
+      <li class="history__item" *ngFor="let v of versions" [class.history__item--current]="!v.url">
+        <div class="history__label">
+          <strong>{{ v.id }}</strong>
+          <span>{{ v.period | translate }}</span>
+        </div>
+        <div class="history__links" *ngIf="v.url; else current">
+          <a class="btn btn--ghost history__btn" [href]="v.url" target="_blank" rel="noopener">{{ 'history.view' | translate }}</a>
+          <a class="btn btn--ghost history__btn" [href]="v.code" target="_blank" rel="noopener"><i class="mdi mdi-github" aria-hidden="true"></i>{{ 'history.code' | translate }}</a>
+        </div>
+        <ng-template #current><span class="history__here">{{ 'history.current' | translate }}</span></ng-template>
+      </li>
+    </ol>
+  </div>
+</div>

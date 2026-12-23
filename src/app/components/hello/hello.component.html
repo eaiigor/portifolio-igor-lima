@@ -17,7 +17,7 @@
       </div>
     </div>
 
-    <aside class="monitor" [attr.aria-label]="'hello.vitalsTitle' | translate">
+    <aside class="monitor" [class.monitor--beat]="beating" (click)="onMonitorTap()" [attr.aria-label]="'hello.vitalsTitle' | translate">
       <p class="monitor__title">{{ 'hello.vitalsTitle' | translate }}</p>
       <dl class="monitor__vitals">
         <div class="vital vital--wide vital--main">
@@ -44,4 +44,5 @@
   <svg class="hero__ecg" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true">
     <path class="ecg ecg--draw" pathLength="100" d="M0 48 H560 l10 0 l8 -9 l8 9 l10 0 l6 16 l9 -58 l9 70 l8 -28 l14 0 l9 -11 l11 11 H1200" />
   </svg>
+  <app-history-panel [open]="historyOpen" (closed)="historyOpen = false"></app-history-panel>
 </section>

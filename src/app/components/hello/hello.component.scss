@@ -1,0 +1,16 @@
+// Easter egg: "batimento" a cada clique no cartão Sinais vitais.
+// Usa transição (e não animation) para não reiniciar a animação de entrada do cartão.
+.monitor {
+  transition: border-color 0.15s var(--ease), box-shadow 0.15s var(--ease);
+}
+
+.monitor--beat {
+  border-color: var(--pulse);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--pulse) 18%, transparent), var(--shadow);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .monitor {
+    transition: none;
+  }
+}

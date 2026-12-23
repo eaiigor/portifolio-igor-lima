@@ -111,5 +111,16 @@
     },
     "footer": {
         "rights": "Igor Lima"
+    },
+    "history": {
+        "title": "Prontuário · histórico",
+        "intro": "Você achou o histórico do paciente: as versões anteriores deste portfólio. É onde eu vejo o quanto evoluí.",
+        "v1Period": "nov/2023 – jul/2024",
+        "v2Period": "ago/2024 – jun/2025",
+        "v3Period": "out/2026 – hoje",
+        "view": "Ver versão",
+        "code": "Ver código",
+        "current": "você está aqui",
+        "close": "Fechar"
     }
 }
