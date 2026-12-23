@@ -2,6 +2,11 @@
 // Usa transição (e não animation) para não reiniciar a animação de entrada do cartão.
 .monitor {
   transition: border-color 0.15s var(--ease), box-shadow 0.15s var(--ease);
+  // cliques rápidos não selecionam o texto nem dão zoom por duplo toque no celular
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .monitor--beat {
