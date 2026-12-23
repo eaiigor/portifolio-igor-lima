@@ -555,6 +555,33 @@ h3 {
   margin-top: 2rem;
 }
 
+.hero__actions .btn {
+  white-space: nowrap;
+}
+
+/* Celular: os quatro botões do topo numa linha só */
+@media (max-width: 480px) {
+  .hero__actions {
+    gap: 0.4rem;
+  }
+
+  .hero__actions .btn {
+    padding: 0.75rem 0.85rem;
+    font-size: 0.92rem;
+  }
+
+  /* o texto "Currículo" já basta; o ícone só ocupa espaço aqui */
+  .hero__actions .btn--ghost:not(.btn--icon) .mdi {
+    display: none;
+  }
+
+  .hero__actions .btn--icon {
+    width: 2.9rem;
+    padding: 0.75rem 0;
+    font-size: 1.05rem;
+  }
+}
+
 /* Cartão "monitor" com sinais vitais */
 .monitor {
   position: relative;
@@ -622,6 +649,18 @@ h3 {
 .vital--main dd {
   font-size: clamp(1.6rem, 3vw, 1.95rem);
   letter-spacing: -0.02em;
+}
+
+/* Celular: "Empresas" só precisa do espaço do número; a stack fica com o resto e não quebra */
+@media (max-width: 480px) {
+  .monitor__vitals {
+    grid-template-columns: auto 1fr;
+    column-gap: 2rem;
+  }
+
+  .vital dd {
+    white-space: nowrap;
+  }
 }
 
 .vital dd.vital__note {

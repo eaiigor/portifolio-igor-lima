@@ -8,4 +8,8 @@ import { JOBS } from '../../shared/jobs';
 })
 export class ExperienceComponent {
   readonly jobs = JOBS;
+
+  // No computador o emprego atual já abre com as responsabilidades; no celular tudo começa fechado
+  // para a página não ficar comprida demais.
+  readonly openFirst = typeof window === 'undefined' || window.matchMedia('(min-width: 861px)').matches;
 }

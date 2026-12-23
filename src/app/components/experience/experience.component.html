@@ -15,7 +15,7 @@
         </div>
         <a class="job__company" [href]="job.url" target="_blank" rel="noopener">{{ 'experiences.' + job.key + 'Company' | translate }}</a>
         <p class="job__text">{{ 'experiences.' + job.key + 'Description' | translate }}</p>
-        <details [open]="first">
+        <details [open]="first && openFirst">
           <summary><i class="mdi mdi-chevron-right" aria-hidden="true"></i>{{ 'experiences.showResponsibilities' | translate }}</summary>
           <ul class="job__list">
             <li *ngFor="let n of job.items">{{ 'experiences.' + job.key + 'Responsibility' + n | translate }}</li>
