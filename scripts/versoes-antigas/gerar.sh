@@ -13,8 +13,18 @@ export PATH="/c/Program Files/nodejs:$PATH"
 
 git -C "$RAIZ" archive "$COMMIT" | tar -x -C "$TMP"
 
-# 1) formulário de contato vira um aviso
-cp "$AQUI/contato.html" "$TMP/src/app/components/contact/contact.component.html"
+# 1) contato fica visível só para ver o layout: apagado, sem resposta a clique/teclado (inert)
+#    e com o aviso por cima (o EmailJS agora exige reCAPTCHA, que esta versão não tem)
+node -e '
+  const fs = require("fs");
+  const [tpl, aviso] = process.argv.slice(1);
+  const original = fs.readFileSync(tpl, "utf8");
+  const nota = fs.readFileSync(aviso, "utf8");
+  fs.writeFileSync(tpl,
+    "<div class=\"contato-congelado\">\n" +
+    "<div class=\"contato-congelado__original\" inert aria-hidden=\"true\">\n" + original + "\n</div>\n" +
+    nota + "</div>\n");
+' "$TMP/src/app/components/contact/contact.component.html" "$AQUI/contato.html"
 
 # 2) não indexar + 3) faixa "voltar para o atual"
 node -e '

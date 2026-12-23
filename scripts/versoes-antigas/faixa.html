@@ -2,7 +2,12 @@
 <style>
   #versao-antiga { position: fixed; left: 0; right: 0; bottom: 0; z-index: 2147483647; display: flex; justify-content: center; align-items: center; gap: .5rem; flex-wrap: wrap; padding: .55rem 1rem; background: #12302f; color: #e2f1ef; font: 500 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; text-align: center; box-shadow: 0 -4px 16px rgba(0,0,0,.18); }
   #versao-antiga a { color: #38d6b0; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
-  body { padding-bottom: 3rem; }
+  body { padding-bottom: 4.5rem; }
+  /* Contato antigo só para ver o layout: apagado e sem funcionar, com o aviso por cima */
+  .contato-congelado { position: relative; }
+  .contato-congelado__original { opacity: .4; filter: grayscale(.6); user-select: none; }
+  .contato-congelado__aviso { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 2; width: max-content; max-width: calc(100% - 2rem); margin: 0; padding: .7rem 1.1rem; border-radius: 999px; background: #12302f; color: #e2f1ef; font: 500 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; text-align: center; box-shadow: 0 6px 24px rgba(0,0,0,.25); }
+  .contato-congelado__aviso a { color: #38d6b0; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
 </style>
 <div id="versao-antiga" role="note">
   Você está vendo meu portfólio de __ANO__ <span aria-hidden="true">·</span> <a href="/">Voltar para o atual</a>
