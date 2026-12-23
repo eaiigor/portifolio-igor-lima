@@ -1,0 +1,35 @@
+// Pote de mel anti-spam: fora da tela, invisível para pessoas e leitores de tela
+.hp {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+// reCAPTCHA invisível: o selo do Google fica escondido e no lugar vai o aviso
+// abaixo do botão (o Google permite esconder o selo desde que o aviso apareça)
+.captcha {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+}
+
+.captcha-note {
+  margin: 0;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: var(--muted);
+
+  a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+
+    &:hover {
+      color: var(--accent);
+    }
+  }
+}

@@ -11,7 +11,7 @@
         </div>
       </div>
 
-      <form class="form card" [formGroup]="form" (ngSubmit)="sendEmail()" novalidate>
+      <form class="form card" [formGroup]="form" (ngSubmit)="sendEmail()" (focusin)="onFormFocus()" novalidate>
         <div class="field" [class.is-invalid]="isFieldInvalid('from_name')">
           <label for="ct-name">{{ 'contact.namePlaceholder' | translate }}</label>
           <input id="ct-name" type="text" formControlName="from_name" autocomplete="name" />
@@ -32,9 +32,20 @@
           <textarea id="ct-message" rows="5" formControlName="message"></textarea>
           <span class="field__error" *ngIf="isFieldInvalid('message')">{{ 'contact.messageRequired' | translate }}</span>
         </div>
+        <div class="hp" aria-hidden="true">
+          <label for="ct-website">Website</label>
+          <input id="ct-website" type="text" formControlName="website" tabindex="-1" autocomplete="off" />
+        </div>
+        <div class="captcha" #captcha></div>
         <button class="btn" type="submit" [disabled]="sending">
           {{ (sending ? 'contact.sending' : 'contact.sendButton') | translate }}
         </button>
+        <p class="captcha-note">
+          {{ 'contact.captchaNote' | translate }}
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">{{ 'contact.captchaPrivacy' | translate }}</a>
+          {{ 'contact.captchaAnd' | translate }}
+          <a href="https://policies.google.com/terms" target="_blank" rel="noopener">{{ 'contact.captchaTerms' | translate }}</a>.
+        </p>
       </form>
   </div>
 </section>

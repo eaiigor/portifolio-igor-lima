@@ -103,6 +103,10 @@
         "sendButton": "Enviar mensagem",
         "sending": "Enviando...",
         "sent": "Mensagem enviada. Obrigado!",
+        "captchaNote": "Protegido pelo reCAPTCHA do Google. Valem a",
+        "captchaPrivacy": "Política de Privacidade",
+        "captchaAnd": "e os",
+        "captchaTerms": "Termos de Serviço",
         "error": "Não foi possível enviar agora. Tente de novo ou escreva para contato@igorlima.dev."
     },
     "footer": {

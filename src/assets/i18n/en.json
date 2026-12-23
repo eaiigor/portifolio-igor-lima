@@ -103,6 +103,10 @@
         "sendButton": "Send message",
         "sending": "Sending...",
         "sent": "Message sent. Thank you!",
+        "captchaNote": "Protected by Google reCAPTCHA. See Google's",
+        "captchaPrivacy": "Privacy Policy",
+        "captchaAnd": "and",
+        "captchaTerms": "Terms of Service",
         "error": "Couldn't send right now. Try again or write to contato@igorlima.dev."
     },
     "footer": {
