@@ -971,9 +971,61 @@ h3 {
   text-decoration: none;
 }
 
+/* Projeto em destaque: ocupa a linha inteira, imagem de um lado e texto do outro */
+.project--featured {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+}
+
+.project--featured .project__shot {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  border-bottom: 0;
+  border-right: 1px solid var(--line);
+}
+
+/* a imagem inteira, sem cortar as pontas do notebook */
+.project--featured .project__shot img {
+  object-fit: contain;
+}
+
+.project--featured .project__body {
+  justify-content: center;
+  padding: 2rem;
+}
+
+.project__badge {
+  align-self: flex-start;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
 @media (max-width: 760px) {
   .projects {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .project--featured {
+    grid-template-columns: 1fr;
+  }
+
+  .project--featured .project__shot {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .project--featured .project__body {
+    padding: 1.5rem;
   }
 }
 

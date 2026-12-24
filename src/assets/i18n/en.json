@@ -41,6 +41,8 @@
     },
     "projects": {
         "projects": "Projects",
+        "featured": "Featured",
+        "pulsoPhrase": "Clinic management system, from booking to the health insurance claim. A schedule that never double-books, check-in with a real-time queue, a call screen for the waiting room TV and the Brazilian TISS consultation form validated against the official ANS schemas. .NET 10 API tested against a real Postgres.",
         "figurinhasPhrase": "Android app that turns photos into WhatsApp stickers. It removes the background on the phone itself, and there is a browser version where you can try the editor.",
         "financiasPhrase": "Personal finance app that brings bank account and credit card together via Open Finance (Pluggy): balance, upcoming bills with installments, purchase simulation and where the money went. PWA on mobile and a desktop-app layout on PC.",
         "iflowPhrase": "Front-end coding challenge that simulates a streaming service: movie search, a details page with the trailer and a \"My list\" saved in the browser.",

@@ -3,6 +3,22 @@
     <h2 class="section__title">{{ 'projects.projects' | translate }}</h2>
   </div>
   <div class="projects">
+    <article class="project project--featured" appReveal>
+      <a class="project__shot" href="https://pulso.igorlima.dev/" target="_blank" rel="noopener" tabindex="-1">
+        <img src="assets/pulso.webp" [alt]="('projects.imageAlt' | translate) + ' Pulso'" loading="lazy" />
+      </a>
+      <div class="project__body">
+        <span class="project__badge">{{ 'projects.featured' | translate }}</span>
+        <h3 class="project__title">Pulso</h3>
+        <p class="project__text">{{ 'projects.pulsoPhrase' | translate }}</p>
+        <ul class="tags"><li>C#</li><li>.NET 10</li><li>PostgreSQL</li><li>SignalR</li><li>Angular</li></ul>
+        <div class="project__links">
+          <a href="https://pulso.igorlima.dev/" target="_blank" rel="noopener"><i class="mdi mdi-open-in-new" aria-hidden="true"></i>{{ 'projects.demo' | translate }}</a>
+          <a href="https://github.com/eaiigor/pulso" target="_blank" rel="noopener"><i class="mdi mdi-github" aria-hidden="true"></i>{{ 'projects.code' | translate }}</a>
+        </div>
+      </div>
+    </article>
+
     <article class="project" appReveal>
       <a class="project__shot" href="https://figurinhas.igorlima.dev/" target="_blank" rel="noopener" tabindex="-1">
         <img src="assets/figurinhas.webp" [alt]="('projects.imageAlt' | translate) + ' Figurinhas'" loading="lazy" />

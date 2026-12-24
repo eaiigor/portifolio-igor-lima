@@ -41,6 +41,8 @@
     },
     "projects": {
         "projects": "Projetos",
+        "featured": "Em destaque",
+        "pulsoPhrase": "Sistema para clínicas, do agendamento à guia do convênio. Agenda que não deixa marcar dois pacientes no mesmo horário, check-in com fila em tempo real, painel de chamada para a TV da recepção e guia de consulta TISS validada nos esquemas oficiais da ANS. API em .NET 10 testada com Postgres de verdade.",
         "figurinhasPhrase": "App de Android que transforma foto em figurinha do WhatsApp. Recorta o fundo sozinho no próprio celular, e tem uma versão no navegador para testar o editor.",
         "financiasPhrase": "App de finanças pessoais que junta conta e cartão via Open Finance (Pluggy): saldo, faturas futuras com parcelas, simulação de compras e para onde foi o dinheiro. PWA no celular e layout de sistema no PC.",
         "iflowPhrase": "Desafio técnico de front-end que simula um serviço de streaming: busca de filmes, página de detalhes com trailer e uma \"Minha lista\" salva no navegador.",
